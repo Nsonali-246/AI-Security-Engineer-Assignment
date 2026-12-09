@@ -71,6 +71,12 @@ python main.py
 - Data analysis and visualisation
 - Basic error handling
 
+## Most Complex Python Code – Weather Wizard: (https://github.com/Nsonali-246/weather_wizard/blob/main/weather_wizard.py)
+
+## Most Complex Database Code – CSV to SQLite: (https://github.com/Nsonali-246/AI-Security-Engineer-Assignment/blob/main/Assignment-1/Problem-3-CSV-SQLite/main.py)
+
+- Internship Code Confidentiality: During my internship at Alcatel-Lucent Enterprise, I gained exposure to technical data and telecom logs. The company's internal source code may contain confidential or proprietary information, so I am unable to share it. Problem 3 is my independent database implementation for this assignment.
+
 ## Assignment 2: AI and Machine Learning Concepts
 
 This section covers my understanding of Artificial Intelligence and Machine Learning concepts.
@@ -102,7 +108,10 @@ This project uses OpenCV, RetinaFace, and ArcFace for face detection and recogni
 
 ## Repository Overview
 
-| Folder | Description |
-| `Assignment-1/` | Python programming, REST APIs, data analysis, SQLite |
-| `Assignment-2/` | AI/ML self-assessment and concept explanations |
-| `Assignment-3/` | Project experience and explanation |
+| Folder / File | Description |
+|---|---|
+| `Assignment-1/` | Python programming tasks, REST API integration, student performance analysis, and SQLite database operations. |
+| `Assignment-2/` | AI/ML self-assessment, LLM chatbot architecture, and vector database concepts. |
+| `Assignment-3/` | Explanation of my OpenCV-Based Enhanced Criminal Identification Mechanism project. |
+| `requirements.txt` | Python libraries required to run the assignment programs. |
+| `README.md` | Overview and documentation of all three assignments. |
