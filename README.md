@@ -70,3 +70,39 @@ python main.py
 - SQLite database operations
 - Data analysis and visualisation
 - Basic error handling
+
+## Assignment 2: AI and Machine Learning Concepts
+
+This section covers my understanding of Artificial Intelligence and Machine Learning concepts.
+
+**Topics included:**
+- **Self-Assessment:** Evaluation of my knowledge of LLMs, Deep Learning, AI, and ML.
+- **LLM Chatbot Architecture:** Explanation of the components and workflow of an LLM-based chatbot.
+- **Vector Databases:** Overview of vector databases and selection of ChromaDB for a hypothetical AI-powered IT support chatbot.
+
+**Folder:** `Assignment-2/`
+
+## Assignment 3: Project Experience
+
+### OpenCV-Based Enhanced Criminal Identification Mechanism
+
+This project uses OpenCV, RetinaFace, and ArcFace for face detection and recognition.
+
+**Key implementation areas:**
+- Face detection from images and video streams.
+- Facial feature extraction using ArcFace embeddings.
+- Comparison against stored synthetic facial records.
+- Displaying potential matching results.
+
+**Technologies:** Python, OpenCV, RetinaFace, ArcFace, InsightFace, Django, Next.js.
+
+**Project Link:** [https://github.com/Nsonali-246/OpenCV-Based-Criminal-Identification-Mechanism-]
+
+**Folder:** `Assignment-3/`
+
+## Repository Overview
+
+| Folder | Description |
+| `Assignment-1/` | Python programming, REST APIs, data analysis, SQLite |
+| `Assignment-2/` | AI/ML self-assessment and concept explanations |
+| `Assignment-3/` | Project experience and explanation |
